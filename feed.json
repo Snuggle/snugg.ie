@@ -367,24 +367,6 @@
 				"tags": ["posts"]
 			},
 			{
-				"id": "http://snuggle.micro.blog/2025/08/15/this-scorch-mark-might-be/",
-				
-				"content_html": "<p>This scorch mark might be why this PSU has been tripping the electrics&hellip;</p>\n<img src=\"uploads/2025/3e092a5d26.png\" alt=\"A close-up view of electronic circuit boards housed in a metallic case, featuring various components and connectors with a scorch mark in the middle.\">\n",
-				"content_text": "This scorch mark might be why this PSU has been tripping the electrics...\n\n<img src=\"uploads/2025/3e092a5d26.png\" alt=\"A close-up view of electronic circuit boards housed in a metallic case, featuring various components and connectors with a scorch mark in the middle.\">\n",
-				"date_published": "2025-08-15T11:33:00+01:00",
-				"url": "https://snugg.ie/2025/08/15/this-scorch-mark-might-be/",
-				"tags": ["posts","projects"]
-			},
-			{
-				"id": "http://snuggle.micro.blog/2025/08/11/trying-to-switch-from-connectx/",
-				
-				"content_html": "<p>Trying to switch from ConnectX4 to ConnectX3 NICs, hopefully this won&rsquo;t run as hot or overheat&hellip;</p>\n<img src=\"uploads/2025/bb68a271fb.png\" alt=\"Two electronic circuit boards with various components and labels are placed side by side on a wooden surface.\">\n",
-				"content_text": "Trying to switch from ConnectX4 to ConnectX3 NICs, hopefully this won't run as hot or overheat...\n\n<img src=\"uploads/2025/bb68a271fb.png\" alt=\"Two electronic circuit boards with various components and labels are placed side by side on a wooden surface.\">\n",
-				"date_published": "2025-08-11T18:49:00+01:00",
-				"url": "https://snugg.ie/2025/08/11/trying-to-switch-from-connectx/",
-				"tags": ["posts","projects"]
-			},
-			{
 				"id": "http://snuggle.micro.blog/2025/06/26/exploring-some-beautiful-gardens/",
 				
 				"content_html": "<p>Exploring some beautiful gardens!</p>\n<img src=\"uploads/2025/a8c5741203.png\">\n",
@@ -950,15 +932,6 @@
 				"date_published": "2022-09-12T17:26:56+01:00",
 				"url": "https://snugg.ie/2022/09/12/geerd-gosh-if.html",
 				"tags": ["posts"]
-			},
-			{
-				"id": "http://snuggle.micro.blog/2022/09/12/ah-gosh-today.html",
-				
-				"content_html": "<p>Ah gosh, today I had my backup server's motherboard pop. One of the VRM's set on fire and released a lot of toxic magic smoke. Disappointing! ☠️🖥️🔥</p>\n<p><img src=\"uploads/2024/9d8d40b73606bb64.jpeg\"><img src=\"uploads/2024/53821eac43222e88.jpeg\"><img src=\"uploads/2024/40eae3011becefc0.jpeg\"></p>\n",
-				"content_text": "<p>Ah gosh, today I had my backup server's motherboard pop. One of the VRM's set on fire and released a lot of toxic magic smoke. Disappointing! ☠️🖥️🔥</p>\n\n<img src=\"uploads/2024/9d8d40b73606bb64.jpeg\"><img src=\"uploads/2024/53821eac43222e88.jpeg\"><img src=\"uploads/2024/40eae3011becefc0.jpeg\">\n",
-				"date_published": "2022-09-12T17:07:22+01:00",
-				"url": "https://snugg.ie/2022/09/12/ah-gosh-today.html",
-				"tags": ["posts","projects"]
 			},
 			{
 				"id": "http://snuggle.micro.blog/2022/08/31/amberage-httpstaishinmiyamotocomshadowban-how.html",
