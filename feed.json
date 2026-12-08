@@ -7,12 +7,30 @@
 	"items": [
 		
 			{
+				"id": "http://snuggle.micro.blog/2026/11/19/batch-made-a-lot-of/",
+				
+				"content_html": "<p>Batch made a lot of broccoli-stilton soup!</p>\n<img src=\"uploads/2026/pxl-20261119-124243926.mp.jpg\" width=\"600\" height=\"450\" alt=\"A person wearing a green apron is sitting at a wooden table with a bowl of green broccoli-stilton soup and a slice of bread on a plate.\">\n",
+				"content_text": "Batch made a lot of broccoli-stilton soup!\n\n<img src=\"uploads/2026/pxl-20261119-124243926.mp.jpg\" width=\"600\" height=\"450\" alt=\"A person wearing a green apron is sitting at a wooden table with a bowl of green broccoli-stilton soup and a slice of bread on a plate.\">\n",
+				"date_published": "2026-11-19T13:30:34+00:00",
+				"url": "https://snugg.ie/2026/11/19/batch-made-a-lot-of/",
+				"tags": ["posts"]
+			},
+			{
 				"id": "http://snuggle.micro.blog/2026/11/18/174241/",
 				
 				"content_html": "<img src=\"uploads/2026/21403.jpg\" width=\"599\" height=\"600\" alt=\"\">\n",
 				"content_text": "<img src=\"uploads/2026/21403.jpg\" width=\"599\" height=\"600\" alt=\"\">\n",
 				"date_published": "2026-11-18T17:42:41+00:00",
 				"url": "https://snugg.ie/2026/11/18/174241/",
+				"tags": ["posts"]
+			},
+			{
+				"id": "http://snuggle.micro.blog/2026/11/05/204900/",
+				
+				"content_html": "<img src=\"uploads/2026/dsc096432-original.jpg\">\n",
+				"content_text": "<img src=\"uploads/2026/dsc096432-original.jpg\">\n",
+				"date_published": "2026-11-05T20:49:00+00:00",
+				"url": "https://snugg.ie/2026/11/05/204900/",
 				"tags": ["posts"]
 			},
 			{
@@ -27,8 +45,8 @@
 			{
 				"id": "http://snuggle.micro.blog/2026/05/28/120343/",
 				
-				"content_html": "<img src=\"uploads/2026/https-snugg.ie-uploads-2026-9e4c495847.jpg\" alt=\"A brown cat is sitting inside a black cardboard box placed on a wooden surface.\">\n",
-				"content_text": "\n\n\n<img src=\"uploads/2026/https-snugg.ie-uploads-2026-9e4c495847.jpg\" alt=\"A brown cat is sitting inside a black cardboard box placed on a wooden surface.\">\n",
+				"content_html": "<img src=\"https://snugg.ie/uploads/2026/https-snugg.ie-uploads-2026-9e4c495847.jpg\" alt=\"A brown cat is sitting inside a black cardboard box placed on a wooden surface.\">\n",
+				"content_text": "\n\n\n<img src=\"https://snugg.ie/uploads/2026/https-snugg.ie-uploads-2026-9e4c495847.jpg\" alt=\"A brown cat is sitting inside a black cardboard box placed on a wooden surface.\">\n",
 				"date_published": "2026-05-28T11:03:43+00:00",
 				"url": "https://snugg.ie/2026/05/28/120343/",
 				"tags": ["posts","pets"]
@@ -45,8 +63,8 @@
 			{
 				"id": "http://snuggle.micro.blog/2026/04/02/selfies-from-stuffed-friends/",
 				
-				"content_html": "<p>Selfies from stuffed friends</p>\n<img src=\"uploads/2026/img-2432.jpg\" width=\"600\" height=\"600\" alt=\"A soft, gray elephant plush toy is in the foreground, with a wooden dresser and some books in the background.\">\n",
-				"content_text": "Selfies from stuffed friends\n\n<img src=\"uploads/2026/img-2432.jpg\" width=\"600\" height=\"600\" alt=\"A soft, gray elephant plush toy is in the foreground, with a wooden dresser and some books in the background.\">\n",
+				"content_html": "<p>Selfies from stuffed friends</p>\n<img src=\"https://snugg.ie/uploads/2026/img-2432.jpg\" width=\"600\" height=\"600\" alt=\"A soft, gray elephant plush toy is in the foreground, with a wooden dresser and some books in the background.\">\n",
+				"content_text": "Selfies from stuffed friends\n\n<img src=\"https://snugg.ie/uploads/2026/img-2432.jpg\" width=\"600\" height=\"600\" alt=\"A soft, gray elephant plush toy is in the foreground, with a wooden dresser and some books in the background.\">\n",
 				"date_published": "2026-04-02T11:19:00+00:00",
 				"url": "https://snugg.ie/2026/04/02/selfies-from-stuffed-friends/",
 				"tags": ["posts"]
